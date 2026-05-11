@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/HeroHunt-ai-team/herohunt-mcp"
+    "url": "https://github.com/yumaheymans/herohunt-mcp"
   },
   "homepage": "https://www.herohunt.ai/people-search-api",
   "dependencies": {
