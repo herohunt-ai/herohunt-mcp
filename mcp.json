@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "herohunt-people-search": {
+      "command": "npx",
+      "args": ["-y", "herohunt-mcp"],
+      "env": {
+        "HEROHUNT_API_KEY": "{{HEROHUNT_API_KEY}}"
+      }
+    }
+  }
+}
