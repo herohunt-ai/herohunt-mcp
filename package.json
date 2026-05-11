@@ -1,6 +1,6 @@
 {
   "name": "herohunt-mcp",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "HeroHunt People Search MCP server. Search for talent across LinkedIn, GitHub, and StackOverflow from any MCP-compatible AI agent.",
   "license": "MIT",
   "type": "module",
@@ -18,9 +18,10 @@
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts"
   },
+  "mcpName": "io.github.herohunt-ai/herohunt-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yumaheymans/herohunt-mcp"
+    "url": "https://github.com/herohunt-ai/herohunt-mcp"
   },
   "homepage": "https://www.herohunt.ai/people-search-api",
   "dependencies": {
