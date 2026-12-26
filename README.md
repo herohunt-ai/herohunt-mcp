@@ -1,5 +1,7 @@
 # herohunt-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-herohunt-ai-herohunt-mcp-854930a6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-herohunt-ai-herohunt-mcp-854930a6)
+
 MCP server for the [HeroHunt People Search API](https://www.herohunt.ai/people-search-api). Search for talent across LinkedIn, GitHub, and StackOverflow from any MCP-compatible AI agent.
 
 ## Quick Start
